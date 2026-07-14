@@ -6,6 +6,8 @@ Booknest Optimizer is a Python project developed as part of the **Codebasics Dat
 
 The project uses the Open Library API and a sample sales dataset to simulate real-world data engineering workflows.
 
+Assignment walkthrough link : https://drive.google.com/drive/folders/18Y1uYlN1mrlzrxd6-vVsJuqG1Yl2RrTb?usp=sharing
+
 ---
 
 ## Technologies Used
